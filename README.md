@@ -1,0 +1,2 @@
+# MesaiTakip
+MesaiTakip uygulması windsurf
